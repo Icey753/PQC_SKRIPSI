@@ -1,0 +1,10 @@
+[package]
+name = "pqc-tls"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Two-stage passive TLS probe (X25519MLKEM768 + classic fallback) and X.509 parser"
+
+[dependencies]
+pqc-core.workspace = true

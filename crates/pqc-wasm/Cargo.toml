@@ -1,0 +1,14 @@
+[package]
+name = "pqc-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "WebAssembly (wasm-bindgen) bindings for browser-based APK PQC scanning"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pqc-core.workspace = true
+pqc-apk.workspace = true

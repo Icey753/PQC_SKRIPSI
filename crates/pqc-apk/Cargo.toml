@@ -1,0 +1,10 @@
+[package]
+name = "pqc-apk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "In-memory Android APK (ZIP/DEX L1-L2 and AXML) cryptographic asset extractor"
+
+[dependencies]
+pqc-core.workspace = true
