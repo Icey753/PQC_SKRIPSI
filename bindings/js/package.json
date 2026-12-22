@@ -1,0 +1,12 @@
+{
+  "name": "pqc-cbom",
+  "version": "0.1.0",
+  "description": "TypeScript/JavaScript wrapper for pqc-cbom (WASM & NAPI-RS bindings)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  }
+}

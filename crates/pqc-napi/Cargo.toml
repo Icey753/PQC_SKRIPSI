@@ -1,0 +1,15 @@
+[package]
+name = "pqc-napi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Node.js native (napi-rs) bindings for APK and TLS PQC scanning"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pqc-core.workspace = true
+pqc-apk.workspace = true
+pqc-tls.workspace = true

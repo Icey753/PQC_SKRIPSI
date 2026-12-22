@@ -1,0 +1,25 @@
+# Rust / Cargo
+/target
+**/*.rs.bk
+*.pdb
+
+# Node / JS / WASM
+node_modules/
+dist/
+pkg/
+*.node
+*.wasm
+.pnpm-store/
+
+# Experiments & generated datasets (keep scripts, ignore raw downloads/outputs)
+experiments/**/raw/
+experiments/**/output/
+benchmarks/**/build/
+*.apk
+*.dex
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
